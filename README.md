@@ -170,7 +170,3 @@ Below is an overview of the database entities and their relationships:
 - Customer support representative mapping.
 - Scalable and easily queryable schema.
 
----
-
-## 📂 File Structure
-
